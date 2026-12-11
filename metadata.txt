@@ -1,0 +1,18 @@
+[general]
+name=SurveyingCalculation
+qgisMinimumVersion=4.4
+qgisMaximumVersion=4.99
+description=Surveying tools for coordinate lists, fieldbooks, traverses, transformations, polygon division, and plotting in QGIS 4.
+about=An unofficial QGIS 4 compatibility port of the SurveyingCalculation plugin originally created by Zoltan Siki and DigiKom Kft. Provides fieldbook and coordinate-list tools, surveying calculations, network adjustment, coordinate transformation, polygon division, and template plotting. Network adjustment and free station calculations require GNU Gama to be installed separately. Version 0.3.5 has been exercised with the included tutorial workflow in QGIS 4.4.0; other tools and QGIS versions may need further validation. Licensed under GNU GPL version 2 or any later version; see LICENSE.
+version=0.3.5
+author=AlvinMN2024 (QGIS 4 port); original project by Zoltan Siki and DigiKom Kft.
+# Original upstream contact retained for now; replace before QGIS Plugins Repository submission.
+email=mail@digikom.hu
+changelog=0.3.5 - QGIS 4 compatibility port; tutorial workflow exercised in QGIS 4.4.0.
+tags=surveying, survey, traverse, coordinate transformation, fieldbook
+homepage=https://github.com/AlvinMN2024/SurveyingCalculation-QGIS4
+repository=https://github.com/AlvinMN2024/SurveyingCalculation-QGIS4
+tracker=https://github.com/AlvinMN2024/SurveyingCalculation-QGIS4/issues
+icon=icon.png
+experimental=True
+deprecated=False
